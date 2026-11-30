@@ -1,0 +1,29 @@
+R_DEF: Internal format may change without notice
+local
+drawable connect_button_bg
+drawable key_bg
+drawable key_bg_active
+drawable key_bg_lock
+drawable key_bg_mod
+drawable status_dot
+id connectButton
+id keyboardContainer
+id lockOverlay
+id statusDot
+id statusText
+layout activity_main
+string app_name
+string connect_to_pc
+string disconnect
+string lock_connecting
+string lock_denied
+string lock_disconnected
+string lock_waiting
+string state_connected
+string state_connecting
+string state_denied
+string state_disconnected
+string state_waiting
+style KeyMod
+style KeyStyle
+style Theme.USBKeyboard

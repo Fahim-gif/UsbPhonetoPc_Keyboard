@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.USBKeyboard" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">#0F1115</item>
+        <item name="android:statusBarColor">#171A21</item>
+        <item name="android:navigationBarColor">#0F1115</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <!-- Normal letter / number / symbol key -->
+    <style name="KeyStyle">
+        <item name="android:background">@drawable/key_bg</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:clickable">true</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <!-- Modifier / function key (darker) -->
+    <style name="KeyMod" parent="KeyStyle">
+        <item name="android:background">@drawable/key_bg_mod</item>
+        <item name="android:textColor">#DDE3F0</item>
+    </style>
+</resources>

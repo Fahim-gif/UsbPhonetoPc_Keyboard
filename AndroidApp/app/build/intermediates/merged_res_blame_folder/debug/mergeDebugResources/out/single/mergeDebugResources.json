@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "C:\\Users\\FMS00\\.gradle\\daemon\\8.7\\com.example.usbkeyboard.app-debug-23:\\drawable_connect_button_bg.xml.flat",
+        "source": "C:\\Users\\FMS00\\.gradle\\daemon\\8.7\\com.example.usbkeyboard.app-main-25:\\drawable\\connect_button_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\FMS00\\.gradle\\daemon\\8.7\\com.example.usbkeyboard.app-debug-23:\\drawable_key_bg_mod.xml.flat",
+        "source": "C:\\Users\\FMS00\\.gradle\\daemon\\8.7\\com.example.usbkeyboard.app-main-25:\\drawable\\key_bg_mod.xml"
+    },
+    {
+        "merged": "com.example.usbkeyboard.app-debug-23:/drawable_key_bg.xml.flat",
+        "source": "com.example.usbkeyboard.app-main-25:/drawable/key_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\FMS00\\.gradle\\daemon\\8.7\\com.example.usbkeyboard.app-debug-23:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\FMS00\\.gradle\\daemon\\8.7\\com.example.usbkeyboard.app-main-25:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.usbkeyboard.app-debug-23:/drawable_key_bg_lock.xml.flat",
+        "source": "com.example.usbkeyboard.app-main-25:/drawable/key_bg_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\FMS00\\.gradle\\daemon\\8.7\\com.example.usbkeyboard.app-debug-23:\\drawable_status_dot.xml.flat",
+        "source": "C:\\Users\\FMS00\\.gradle\\daemon\\8.7\\com.example.usbkeyboard.app-main-25:\\drawable\\status_dot.xml"
+    },
+    {
+        "merged": "com.example.usbkeyboard.app-debug-23:/layout_activity_main.xml.flat",
+        "source": "com.example.usbkeyboard.app-main-25:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.usbkeyboard.app-debug-23:/drawable_key_bg_active.xml.flat",
+        "source": "com.example.usbkeyboard.app-main-25:/drawable/key_bg_active.xml"
+    },
+    {
+        "merged": "C:\\Users\\FMS00\\.gradle\\daemon\\8.7\\com.example.usbkeyboard.app-debug-23:\\drawable_key_bg.xml.flat",
+        "source": "C:\\Users\\FMS00\\.gradle\\daemon\\8.7\\com.example.usbkeyboard.app-main-25:\\drawable\\key_bg.xml"
+    },
+    {
+        "merged": "com.example.usbkeyboard.app-debug-23:/drawable_key_bg_mod.xml.flat",
+        "source": "com.example.usbkeyboard.app-main-25:/drawable/key_bg_mod.xml"
+    },
+    {
+        "merged": "C:\\Users\\FMS00\\.gradle\\daemon\\8.7\\com.example.usbkeyboard.app-debug-23:\\drawable_key_bg_active.xml.flat",
+        "source": "C:\\Users\\FMS00\\.gradle\\daemon\\8.7\\com.example.usbkeyboard.app-main-25:\\drawable\\key_bg_active.xml"
+    }
+]

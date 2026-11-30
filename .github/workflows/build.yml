@@ -1,0 +1,66 @@
+name: Build apps
+
+# Builds the Windows .exe, the macOS app and the Android APK in the cloud.
+# Push this folder to a GitHub repo, open the "Actions" tab, run "Build apps",
+# then download the files from "Artifacts" at the bottom of the run page.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+jobs:
+  windows-exe:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build exe + bundle adb
+        shell: pwsh
+        working-directory: PCReceiver
+        run: |
+          python -m pip install -r requirements.txt pyinstaller
+          Invoke-WebRequest https://dl.google.com/android/repository/platform-tools-latest-windows.zip -OutFile platform-tools.zip
+          Expand-Archive platform-tools.zip .
+          python -m PyInstaller --noconfirm --clean --onefile --windowed --name USBKeyboardReceiver pc_keyboard_receiver.py
+          Copy-Item platform-tools dist\platform-tools -Recurse
+      - uses: actions/upload-artifact@v4
+        with:
+          name: USBKeyboardReceiver-Windows
+          path: PCReceiver/dist
+
+  macos-app:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build app + bundle adb
+        working-directory: PCReceiver
+        run: |
+          brew install python-tk@3.12 || true
+          bash build_app.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: USBKeyboardReceiver-macOS
+          path: PCReceiver/dist
+
+  android-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.7"
+      - name: Build debug APK
+        run: gradle -p AndroidApp assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: USBTouchKeyboard-APK
+          path: AndroidApp/app/build/outputs/apk/debug/app-debug.apk

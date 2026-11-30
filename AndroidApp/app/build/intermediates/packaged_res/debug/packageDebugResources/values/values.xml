@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">USB Touch Keyboard</string>
+    <string name="connect_to_pc">Connect to PC</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="lock_connecting">Keyboard locked\n\nContacting the PC receiver…</string>
+    <string name="lock_denied">Keyboard locked\n\nThe PC rejected the connection. Tap “Connect to PC” to try again.</string>
+    <string name="lock_disconnected">Keyboard locked\n\nPlug in USB, start the PC receiver, then tap “Connect to PC”.</string>
+    <string name="lock_waiting">Keyboard locked\n\nClick “Accept” on your PC to unlock.</string>
+    <string name="state_connected">Connected &amp; Active</string>
+    <string name="state_connecting">Connecting to PC…</string>
+    <string name="state_denied">Permission Denied by PC</string>
+    <string name="state_disconnected">Disconnected</string>
+    <string name="state_waiting">Waiting for PC Permission</string>
+    <style name="KeyMod" parent="KeyStyle">
+        <item name="android:background">@drawable/key_bg_mod</item>
+        <item name="android:textColor">#DDE3F0</item>
+    </style>
+    <style name="KeyStyle">
+        <item name="android:background">@drawable/key_bg</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:clickable">true</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">1</item>
+    </style>
+    <style name="Theme.USBKeyboard" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">#0F1115</item>
+        <item name="android:statusBarColor">#171A21</item>
+        <item name="android:navigationBarColor">#0F1115</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
